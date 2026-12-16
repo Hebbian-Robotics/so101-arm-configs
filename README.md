@@ -1,8 +1,7 @@
 # SO-101 arm configurations
 
 Each `arms/<USB-controller-serial>/` directory contains the SO-101 setup in
-`setup.toml` and its LeRobot-compatible `calibration.json`. Keep this repository
-private and use a separate entry for each arm.
+`setup.toml` and its LeRobot-compatible `calibration.json`.
 
 To calibrate, stop the controller, support and disable the arm, then run the
 [SO-101 calibration tool](https://github.com/Hebbian-Robotics/so101/tree/main/setup)
