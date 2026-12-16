@@ -28,5 +28,5 @@ gripper_sign = 1
 gripper_offset_radians = 0.9450666475805206
 
 [gripper]
-closed_position_radians = -0.12104999999999999
-open_position_radians = 2.0127172759489267
+closed_position_radians = -0.09343834581805843
+open_position_radians = 1.9851056217669854
