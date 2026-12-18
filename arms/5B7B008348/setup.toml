@@ -1,0 +1,32 @@
+serial = "5B7B008348"
+model_variant = "soft-gripper-camera"
+
+[motor_ids]
+shoulder_pan = 1
+shoulder_lift = 2
+elbow_flex = 3
+wrist_flex = 4
+wrist_roll = 5
+gripper = 6
+
+[alignment]
+joint_signs = [
+    1,
+    1,
+    1,
+    1,
+    1,
+]
+joint_offsets_radians = [
+    -0.02497120025868089,
+    -0.039504504984532826,
+    -0.14483097477940757,
+    -0.09052532496257366,
+    -0.003768077306207235,
+]
+gripper_sign = 1
+gripper_offset_radians = 0.900581204731837
+
+[gripper]
+closed_position_radians = -0.15939951969714106
+open_position_radians = 1.9620959099487005

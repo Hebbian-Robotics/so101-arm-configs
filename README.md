@@ -56,6 +56,7 @@ for camera discovery and troubleshooting.
 | 20 | [`5B7B009780`](arms/5B7B009780/) |
 | 21 | [`5B7B014509`](arms/5B7B014509/) |
 | 22 | [`5CF7027295`](arms/5CF7027295/) |
+| 23 | [`5B7B008348`](arms/5B7B008348/) |
 
 Board labels can be any unique name. We currently use sequential numbers.
 Calibration directories are keyed by USB serial.
